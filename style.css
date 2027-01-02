@@ -236,3 +236,11 @@
 /* Final hero headline sizing: 98px desktop; compact single-line mobile lead. */
 .reference-hero h1{font-size:clamp(60px,7vw,98px)}
 @media(max-width:600px){.reference-hero h1{font-size:32px;letter-spacing:-1.4px;line-height:1.2}}
+
+/* Refine hero vertical rhythm without crowding the content. */
+.reference-hero .hero-wordmark{margin-bottom:32px}
+.reference-hero .positioning{margin-top:14px;margin-bottom:16px}
+@media(max-width:600px){
+  .reference-hero .hero-wordmark{margin-bottom:26px}
+  .reference-hero .positioning{margin-top:12px;margin-bottom:14px}
+}
