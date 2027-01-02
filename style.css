@@ -244,3 +244,64 @@
   .reference-hero .hero-wordmark{margin-bottom:26px}
   .reference-hero .positioning{margin-top:12px;margin-bottom:14px}
 }
+
+/* Brighter, high-contrast CTA system with consistent depth and glow. */
+:root{
+  --cta-purple:#8b35ff;
+  --cta-purple-bright:#a34dff;
+  --cta-purple-deep:#5d20d6;
+  --cta-glow:rgba(139,53,255,.38);
+}
+.button,
+.reference-hero .hero-talk,
+.all-projects-button,
+.inquiry-form .button,
+.site-footer>.button,
+.footer-subscribe .button,
+.dock .dock-cta{
+  color:#fff;
+  background:linear-gradient(115deg,var(--cta-purple-deep) 0%,#8534f5 48%,var(--cta-purple-bright) 100%);
+  border:1px solid rgba(220,190,255,.72);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -2px 0 rgba(45,8,110,.22),0 5px 14px rgba(94,32,214,.34),0 0 24px var(--cta-glow);
+  transition:transform .22s ease,box-shadow .22s ease,filter .22s ease,background .22s ease;
+}
+.button:hover,
+.reference-hero .hero-talk:hover,
+.all-projects-button:hover,
+.inquiry-form .button:hover,
+.site-footer>.button:hover,
+.dock .dock-cta:hover{
+  transform:translateY(-3px);
+  filter:brightness(1.13) saturate(1.12);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 9px 22px rgba(94,32,214,.42),0 0 34px rgba(163,77,255,.48);
+}
+.button:active,
+.reference-hero .hero-talk:active,
+.all-projects-button:active,
+.inquiry-form .button:active,
+.dock .dock-cta:active{
+  transform:translateY(-1px);
+  filter:brightness(1.04);
+  box-shadow:inset 0 2px 5px rgba(35,8,80,.28),0 3px 10px rgba(94,32,214,.3);
+}
+.dock{
+  box-shadow:0 12px 36px rgba(0,0,0,.52),0 0 0 1px rgba(160,110,255,.12);
+}
+.dock .dock-cta{
+  border-radius:8px;
+  text-shadow:0 1px 2px rgba(25,5,65,.35);
+}
+.all-projects-button{
+  text-decoration:none;
+  text-shadow:0 1px 2px rgba(25,5,65,.3);
+}
+.footer-subscribe .button:disabled{
+  opacity:.82;
+  cursor:not-allowed;
+  filter:saturate(.8);
+}
+@media(prefers-reduced-motion:reduce){
+  .button,.reference-hero .hero-talk,.all-projects-button,.inquiry-form .button,.site-footer>.button,.footer-subscribe .button,.dock .dock-cta{
+    transition:none;
+  }
+}
